@@ -16,12 +16,15 @@
 <a id="about"></a>
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-header-about-night.svg" width="100%" alt="About"/>
 
-B.Tech student at **IIT Kanpur**, working across embedded systems, vehicle dynamics, computer vision, and ML/signal processing — from custom PCBs and ESP32 firmware to the models and dashboards that make sense of the data they produce.
+Hi, I'm Kanak! 👋 I'm a final-year Mechanical Engineering student at **IIT Kanpur**, and I work where machines meet data. I've designed a sensor board that tracks how a vehicle rolls and turns, and built software that spots metal chips coming off a lathe.
 
-- Embedded systems & sensor fusion (ESP32, I2C, IMUs)
-- Vehicle dynamics & ISO 4138 handling analysis
-- Computer vision & complex-valued neural networks
-- ML / signal processing for tabular and time-series data
+I interned at **Bajaj Auto R&D** and will be joining them full time after I graduate.
+
+I was also part of **IITK Motorsports**, our Formula Student team. I helped design and assemble the powertrain for our electric race car, from choosing the motor and gear ratio to checking that the gears could take the load. I helped lead finance and marketing too.
+
+Away from my desk, I'm usually in the pool. I've swum for IIT Kanpur at four Inter IITs and captained the women's team in 2025.
+
+📬 **Open to remote internships** until I graduate.
 
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>
 

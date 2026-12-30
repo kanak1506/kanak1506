@@ -53,6 +53,13 @@ B.Tech student at **IIT Kanpur**, working across embedded systems, vehicle dynam
 </a>
 </td>
 </tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/kanak1506/Vision-Based-Chip-Detection">
+<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-card-chip-night.svg" width="100%"/>
+</a>
+</td>
+</tr>
 </table>
 
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>

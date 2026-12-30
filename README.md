@@ -140,10 +140,8 @@ B.Tech student at **IIT Kanpur**, working across embedded systems, vehicle dynam
 
 <div align="center">
 <br/>
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-chips.svg" width="49%" alt="Chip Hunter: mapped metal chips in 4,881 video frames"/>
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-circuit.svg" width="49%" alt="Circuit Crafter: designed a 2-layer ESP32 sensor board"/>
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-data.svg" width="49%" alt="Data Miner: ranked offers across 770K+ rows for AMEX"/>
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-iris.svg" width="49%" alt="Second Sight: trained a complex-valued iris network"/>
+<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-formula.svg" width="49%" alt="First place: IITK Motorsports, overall winners in the EV category at Formula Imperial 2024, Noida"/>
+<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-ach-swimming.svg" width="49%" alt="Inter IIT swimming, 2023 to 2026: 8 medals, 2 silver and 6 bronze, and captain of the women's team in 2025"/>
 <br/><br/>
 </div>
 

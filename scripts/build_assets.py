@@ -28,12 +28,12 @@ ICONS = {
     "chest": ({"b": "#9C6B32", "d": "#5C3D1A", "k": "#2B1B0A", "y": "#FFD84D", "w": "#E8E8F0"}, [
         "............", ".kkkkkkkkkk.", "kbbbbbbbbbbk", "kbbbbbbbbbbk", "kddddyyddddk", "kkkkkywkkkkk",
         "kbbbbyybbbbk", "kbbbbbbbbbbk", "kbbbbbbbbbbk", "kddddddddddk", ".kkkkkkkkkk.", "............"]),
-    "board": ({"g": "#3E8B3A", "d": "#255422", "k": "#15151A", "y": "#FFD84D", "s": "#B8B8C0"}, [
-        "............", ".gggggggggg.", ".gyggggggyg.", ".ggskkkksgg.", ".gdskkkksdg.", ".ggskkkksgg.",
-        ".gdskkkksdg.", ".gggddddggg.", ".gsgsgsgsgg.", ".gygggggyyg.", ".gggggggggg.", "............"]),
-    "pick": ({"c": "#6FE0E0", "d": "#2E8C8C", "b": "#9C6B32", "k": "#5C3D1A"}, [
-        "............", "...cccccc...", "..cddddddc..", ".......bdcc.", "......bkbdc.", ".....bk..cc.",
-        "....bk...cc.", "...bk....cc.", "..bk.....c..", ".bk.........", ".k..........", "............"]),
+    "silver": ({"r": "#C0392B", "b": "#3F8ADD", "m": "#C9CDD6", "h": "#FFFFFF", "d": "#7F8592"}, [
+        "..rr....bb..", "..rrr..bbb..", "...rrrbbb...", "....rrbb....", "....mmmm....", "..mmmmmmmm..",
+        "..mmhhhhmd..", ".mmhmmmmdmd.", ".mmhmmmmdmd.", "..mmddddmd..", "..mmmmmmdd..", "....dddd...."]),
+    "trophy": ({"y": "#FFD84D", "h": "#FFF3B0", "o": "#C98A1B", "b": "#6B4E2E", "k": "#3C2B18"}, [
+        "............", "..yyyyyyyo..", "yyyhyyyyoyyo", "y.yhyyyyo.yo", "y.yhyyyyo.yo", ".yyhyyyyoyo.",
+        "...yyyyyo...", "....yyyo....", ".....yo.....", ".....yo.....", "...bbbbbb...", "..kkkkkkkk.."]),
 }
 
 CARDS = [
@@ -54,10 +54,10 @@ CARDS = [
 MENU = [("about", "ABOUT"), ("tech", "TECH STACK"), ("projects", "PROJECTS"), ("achievements", "ACHIEVEMENTS"), ("contact", "CONTACT")]
 
 ACHIEVEMENTS = [
-    ("circuit", "board", "CIRCUIT CRAFTER", "Designed a 2-layer ESP32 sensor board"),
-    ("chips", "coil", "CHIP HUNTER", "Mapped metal chips in 4,881 video frames"),
-    ("data", "pick", "DATA MINER", "Ranked offers across 770K+ rows for AMEX"),
-    ("iris", "eye", "SECOND SIGHT", "Trained a complex-valued iris network"),
+    ("formula", "trophy", "FIRST PLACE", "FORMULA IMPERIAL 2024, NOIDA",
+     ["Overall winners in the EV category", "With IITK Motorsports (Formula Student)"]),
+    ("swimming", "silver", "TEAM CAPTAIN", "INTER IIT SWIMMING, 2023-2026",
+     ["8 medals: 2 silver, 6 bronze", "Captain of the women's team in 2025"]),
 ]
 
 
@@ -111,15 +111,15 @@ def button(label):
     return svg(w, 48, label.title(), "".join(b))
 
 
-def toast(i, ic, title, line):
-    w, h, d = 640, 120, i * 1.2
+def toast(i, ic, label, title, lines):
+    w, h, d = 640, 96 + 24 * len(lines), i * 1.2
     b = [f'<rect width="{w}" height="{h}" fill="#000"/><rect x="4" y="4" width="{w-8}" height="{h-8}" fill="#212126"/>',
          f'<rect x="4" y="4" width="{w-8}" height="4" fill="#55555C"/><rect x="4" y="4" width="4" height="{h-8}" fill="#55555C"/>',
          '<rect x="20" y="20" width="80" height="80" fill="#3A3A40"/><rect x="20" y="20" width="80" height="4" fill="#26262B"/><rect x="20" y="20" width="4" height="80" fill="#26262B"/>',
          icon(ic, 24, 24, 6),
-         text(118, 40, 15, "#7FDB7F", "ACHIEVEMENT UNLOCKED", 2), text(118, 68, 21, "#FFD84D", title, 1), text(118, 96, 17, "#C8C8D0", line),
+         text(118, 40, 15, "#7FDB7F", label, 2), text(118, 68, 21, "#FFD84D", title, 1), *[text(118, 96 + 24 * n, 17, "#C8C8D0", l) for n, l in enumerate(lines)],
          f'<rect x="-60" y="4" width="40" height="{h-8}" fill="#FFFFFF" opacity="0.10"><animate attributeName="x" values="-60;{w};{w}" keyTimes="0;0.2;1" dur="7s" begin="{d}s" repeatCount="indefinite"/></rect>']
-    return svg(w, h, f"Achievement unlocked: {title}. {line}", "\n".join(b))
+    return svg(w, h, f"{label.capitalize()}: {title}. {'. '.join(lines)}", "\n".join(b))
 
 
 def header(label):

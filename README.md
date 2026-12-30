@@ -78,61 +78,6 @@ B.Tech student at **IIT Kanpur**, working across embedded systems, vehicle dynam
 </tr>
 </table>
 
-<details>
-<summary><b>Inspect: Vision-Based Chip Detection</b></summary>
-
-- **Problem:** Metal chips show how well a cut is going, but glare, a spinning workpiece and old chips make them hard to see on video.
-- **Approach:** Tracks the tool tip, cleans up glare, finds thin moving ridges, then labels each chip's shape with fixed rules.
-- **Result:** Overlap with hand-drawn masks (IoU) rose from 0.061 to 0.168 on 12 test frames. False-positive pixels on 3 chip-free frames fell from 1,168 to 0.
-
-[Open the repository](https://github.com/kanak1506/Vision-Based-Chip-Detection)
-
-</details>
-
-<details>
-<summary><b>Inspect: IMU Vehicle Dynamics System</b></summary>
-
-- **Problem:** Measuring how a vehicle rolls and turns usually needs expensive track equipment.
-- **Approach:** A custom 2-layer PCB with an ESP32 and a BNO085 motion sensor, reset-safe firmware, and a dashboard that runs the ISO 4138 analysis.
-- **Result:** Recovered a known roll gradient to within 0.01% on simulated data. A valid real-world track run is the next step.
-
-[Open the repository](https://github.com/kanak1506/IMU-Based-Vehicle-Dynamics-Measurement-System)
-
-</details>
-
-<details>
-<summary><b>Inspect: EE6555 Iris Recognition</b></summary>
-
-- **Problem:** Classic iris matching relies on hand-tuned filters that struggle when lighting changes.
-- **Approach:** Finds the iris, unwraps it into a flat strip, then classifies it with a complex-valued network that starts from Gabor filters.
-- **Result:** A working pipeline from raw eye image to identity, trained on 200 identities with 717,496 parameters.
-
-[Open the repository](https://github.com/kanak1506/EE6555-IrisDetection)
-
-</details>
-
-<details>
-<summary><b>Inspect: ML Vehicle Behaviour Estimator</b></summary>
-
-- **Problem:** Finding out how a vehicle handles normally means building it and testing it on a track.
-- **Approach:** Compares Ridge, Random Forest and neural network models, always testing on vehicles the model hasn't seen.
-- **Result:** Predicts roll gradient with an R² of 0.76. Understeer is much harder to predict, at 0.21.
-
-[Open the repository](https://github.com/kanak1506/ML-Based-Vehicle-Behaviour-Estimator)
-
-</details>
-
-<details>
-<summary><b>Inspect: Offer Click-Through Ranking</b></summary>
-
-- **Problem:** Only 4.81% of the offers shown to card customers get clicked, so picking the right ones is hard.
-- **Approach:** Adds 20 engineered features to 770K+ rows, then trains LightGBM and ranks up to 7 offers per customer.
-- **Result:** Scored 0.0483 MAP@7 in cross-validation for the American Express Campus Challenge.
-
-[Open the repository](https://github.com/kanak1506/Predictive-Modeling-for-Digital-Offer-Click-Through)
-
-</details>
-
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>
 
 <a id="achievements"></a>

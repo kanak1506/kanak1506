@@ -64,18 +64,6 @@ B.Tech student at **IIT Kanpur**, working across embedded systems, vehicle dynam
 
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-header-stats-night.svg" width="100%"/>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=kanak1506&background=0d1117&border=0d1117&stroke=3E6B26&ring=FFB82E&fire=FF8C1A&currStreakNum=F4E9D0&sideNums=F4E9D0&currStreakLabel=FFD84D&sideLabels=B8B8C0&dates=6E6E78&hide_border=true" width="70%"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanak1506&bg_color=0d1117&color=B8B8C0&line=3E6B26&point=FFB82E&area=true&area_color=1E2A1A&hide_border=true" width="100%"/>
-</div>
-
-<img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>
-
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-header-snake-night.svg" width="100%"/>
 
 <picture>

@@ -16,15 +16,15 @@
 <a id="about"></a>
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-header-about-night.svg" width="100%" alt="About"/>
 
-Hi, I'm Kanak! 👋 I'm a final-year Mechanical Engineering student at **IIT Kanpur**, and I work where machines meet data. I've designed a sensor board that tracks how a vehicle rolls and turns, and built software that spots metal chips coming off a lathe.
+Hi, I'm Kanak, a final-year Mechanical Engineering student at **IIT Kanpur**. I enjoy building things, and I'm just as interested in the business side of making them succeed.
 
-I interned at **Bajaj Auto R&D** and will be joining them full time after I graduate.
+On the engineering side, I interned at **Bajaj Auto R&D** and will be joining them full time after I graduate. I've also designed a sensor board for vehicle testing and built software that spots metal chips in machining video.
 
-I was also part of **IITK Motorsports**, our Formula Student team. I helped design and assemble the powertrain for our electric race car, from choosing the motor and gear ratio to checking that the gears could take the load. I helped lead finance and marketing too.
+At **IITK Motorsports**, our Formula Student team, I got to do both: I worked on our electric car's powertrain and helped lead finance and marketing.
 
-Away from my desk, I'm usually in the pool. I've swum for IIT Kanpur at four Inter IITs and captained the women's team in 2025.
+Outside of work, I swim. I captained the IIT Kanpur women's team in 2025 and have won eight medals across four Inter IITs.
 
-📬 **Open to remote internships** until I graduate.
+I'm open to remote internships until I graduate, especially in **founder's office, product, strategy or engineering** roles. If you're working on something interesting, I'd love to hear from you.
 
 <img src="https://raw.githubusercontent.com/kanak1506/kanak1506/main/assets/mc-divider-night.svg" width="100%"/>
 

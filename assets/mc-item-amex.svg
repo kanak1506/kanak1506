@@ -1,0 +1,16 @@
+<svg width="640" height="250" viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="OFFER CLICK-THROUGH RANKING. Ranks card offers for each customer. Built for the AMEX Campus Challenge. Trained on 770K+ offer views.">
+<rect width="640" height="250" fill="#6B4E2E"/>
+<rect width="640" height="7" fill="#7E5E3A"/><rect width="7" height="250" fill="#7E5E3A"/>
+<rect y="243" width="640" height="7" fill="#4E3820"/><rect x="633" width="7" height="250" fill="#4E3820"/>
+<rect x="14" y="14" width="612" height="222" fill="#15151A"/><rect x="14" y="14" width="612" height="4" fill="#0C0C10"/><rect x="14" y="14" width="4" height="222" fill="#0C0C10"/>
+<rect x="32" y="44" width="96" height="96" fill="#3A3A40"/>
+<rect x="38" y="50" width="84" height="84" fill="#3F8ADD" opacity="0.12"><animate attributeName="opacity" values="0.08;0.32;0.08" dur="3s" begin="2.0s" repeatCount="indefinite"/></rect>
+<rect x="32" y="44" width="96" height="6" fill="#26262B"/><rect x="32" y="44" width="6" height="96" fill="#26262B"/><rect x="32" y="134" width="96" height="6" fill="#55555C"/><rect x="122" y="44" width="6" height="96" fill="#55555C"/>
+<g><rect x="50" y="68" width="60" height="6" fill="#3F8ADD"/><rect x="44" y="74" width="72" height="6" fill="#3F8ADD"/><rect x="44" y="80" width="72" height="6" fill="#184F8A"/><rect x="44" y="86" width="72" height="6" fill="#3F8ADD"/><rect x="44" y="92" width="6" height="6" fill="#3F8ADD"/><rect x="50" y="92" width="12" height="6" fill="#FFD84D"/><rect x="62" y="92" width="6" height="6" fill="#C98A1B"/><rect x="68" y="92" width="48" height="6" fill="#3F8ADD"/><rect x="44" y="98" width="6" height="6" fill="#3F8ADD"/><rect x="50" y="98" width="12" height="6" fill="#FFD84D"/><rect x="62" y="98" width="6" height="6" fill="#C98A1B"/><rect x="68" y="98" width="48" height="6" fill="#3F8ADD"/><rect x="44" y="104" width="42" height="6" fill="#3F8ADD"/><rect x="86" y="104" width="24" height="6" fill="#E8E8F0"/><rect x="110" y="104" width="6" height="6" fill="#3F8ADD"/><rect x="44" y="110" width="72" height="6" fill="#3F8ADD"/><rect x="50" y="116" width="60" height="6" fill="#3F8ADD"/><animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" keyTimes="0;0.5;1" calcMode="discrete" dur="1.8s" begin="2.0s" repeatCount="indefinite"/></g>
+<text x="148" y="64" font-family="'Courier New', monospace" font-weight="700" font-size="21" letter-spacing="1" fill="#FFD84D" >OFFER CLICK-THROUGH RANKING</text>
+<text x="148" y="97" font-family="'Courier New', monospace" font-weight="700" font-size="18" letter-spacing="0" fill="#C8C8D0" >Ranks card offers for each customer.</text>
+<text x="148" y="121" font-family="'Courier New', monospace" font-weight="700" font-size="18" letter-spacing="0" fill="#C8C8D0" >Built for the AMEX Campus Challenge.</text>
+<rect x="148" y="140" width="470" height="36" fill="#22301C"/><rect x="148" y="140" width="5" height="36" fill="#63A83C"/>
+<text x="164" y="164" font-family="'Courier New', monospace" font-weight="700" font-size="18" letter-spacing="0" fill="#F4E9D0" >Trained on 770K+ offer views</text>
+<text x="148" y="208" font-family="'Courier New', monospace" font-weight="700" font-size="15" letter-spacing="2" fill="#7FDB7F" >LIGHTGBM / PANDAS</text>
+</svg>
